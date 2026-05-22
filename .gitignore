@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.next/
+*.egg-info/
+dist/
+*.index
+*.pkl
+chroma_data/
+faiss_index/
